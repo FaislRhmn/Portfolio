@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faisal Rahman | Creative Portfolio 2026</title>
+  <meta
+    name="description"
+    content="Portofolio Faisal Rahman 2026 — Crafting Visual Experiences That Drive Commerce. Graphic Design, POSM, Packaging, Brand Video Talent, dan Host E-Commerce Live."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@400;600&family=Roboto:wght@400;500;600&family=Vina+Sans&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main>
+    <!-- =====================================================================
+         SECTION 1: HERO
+         ===================================================================== -->
+    <section class="hero" aria-label="Hero — Faisal Rahman">
+      <div class="hero__bg-wrap" aria-hidden="true">
+        <img
+          src="./assets/hero-bg.png"
+          alt=""
+          class="hero__bg-img"
+        />
+        <div class="hero__gradient-overlay"></div>
+      </div>
+
+      <div class="hero__inner">
+        <nav class="hero__pills-stage" aria-label="Pengalaman utama">
+          <a
+            href="#periode-1"
+            class="glass-pill"
+            data-target-card="periode-1"
+            title="Lihat pengalaman di PT MATEREE Nusantara Utama"
+          >
+            <span class="glass-pill__icon">
+              <img src="./assets/logo-materee.svg" alt="Materee" />
+            </span>
+            <span class="glass-pill__label">Materee</span>
+            <span class="glass-pill__badge">Now</span>
+          </a>
+
+          <div class="hero__pills-row">
+            <a
+              href="#periode-3"
+              class="glass-pill"
+              data-target-card="periode-3"
+              title="Lihat pengalaman di PT MIBO Digital Indonesia"
+            >
+              <span class="glass-pill__icon">
+                <span class="glass-pill__mibo-mask">
+                  <img src="./assets/LOGO MIBO.png" alt="Mibo Indonesia" />
+                </span>
+              </span>
+              <span class="glass-pill__label">Mibo Indonesia</span>
+              <span class="glass-pill__badge">2023</span>
+            </a>
+
+            <a
+              
+              href="#karir"
+              id="meBtn"
+              class="glass-pill glass-pill--me"
+              role="button"
+              aria-expanded="false"
+              aria-controls="mePanel"
+              title="Kenalan dengan saya"
+            
+            >
+              <span class="glass-pill__label">Me</span>
+              <img
+                src="./assets/arrow-down-me.svg"
+                alt=""
+                class="glass-pill__arrow"
+                aria-hidden="true"
+              />
+            </a>
+
+            <a
+              href="#periode-2"
+              class="glass-pill"
+              data-target-card="periode-2"
+              title="Lihat pengalaman di Toko Cat Warnaku"
+            >
+              <span class="glass-pill__icon">
+                <img src="./assets/logo-warnaku.svg" alt="Toko Cat Warnaku" />
+              </span>
+              <span class="glass-pill__label">Toko Cat Warnaku</span>
+              <span class="glass-pill__badge">Now</span>
+            </a>
+          </div>
+        </nav>
+
+        <div>
+                    <header class="hero__headlines">
+            <h1 class="hero__title-left">
+              <span class="sr-only">Crafting Visual Experiences</span>
+              <img src="./assets/Crafting Visual Experiences.png" alt="" aria-hidden="true" />
+            </h1>
+
+            <div class="hero__title-right">
+              <span class="sr-only">That Drive Commerce</span>
+              <img src="./assets/That Drive Commerce.png" alt="" aria-hidden="true" />
+            </div>
+          </header>
+
+          <p class="hero__footer-tag">FAISAL RAHMAN | 2026</p>
+        </div>
+      </div>
+      <!-- Gradient hitam kanan (muncul saat Me diklik) -->
+      <div class="hero__me-shade" aria-hidden="true"></div>
+
+      <!-- Pop-up Me -->
+      <aside class="me-panel" id="mePanel" aria-hidden="true" aria-label="Tentang Faisal">
+        <button class="me-panel__close" id="meClose" type="button" aria-label="Tutup">&times;</button>
+
+        <h2 class="me-panel__name">Hey, I'm Faisal</h2>
+        <p class="me-panel__role">Graphic Designer · Creative Team · Talent &amp; Host</p>
+        <p class="me-panel__tagline">Creativity isn’t my skill, it’s my default setting.</p>
+
+               <!-- Tab -->
+        <div class="me-tabs" role="tablist" aria-label="Profil Faisal">
+          <button type="button" class="me-tab is-active" role="tab" id="tab-edu" aria-selected="true" aria-controls="pane-edu" data-tab="edu">Education</button>
+          <button type="button" class="me-tab" role="tab" id="tab-work" aria-selected="false" aria-controls="pane-work" data-tab="work">Work</button>
+        </div>
+
+        <!-- Pane: Education -->
+        <div class="me-panel__list me-pane is-active" role="tabpanel" id="pane-edu" aria-labelledby="tab-edu" data-pane="edu">
+          <div class="me-panel__item">
+            <strong>UIN Jakarta, S1 Sistem Informasi</strong>
+            <span>IPK 3,74, 2020-2025</span>
+          </div>
+          <div class="me-panel__item">
+            <strong>Tertarik UI dan UX</strong>
+            <span>Selalu mengambil bagian design thinking ditiap tugas pembuatan sistem</span>
+          </div>
+          <div class="me-panel__item">
+            <strong>Tugas Akhir agar lulus menjadi Sarjana Komputer</strong>
+            <span>Judul Skripsi : Perancangan UI/UX Aplikasi Mobile Portal Berita Sukabumi Update Menggunakan Metode Goal-Direct Design</span>
+          </div>
+        </div>
+
+        <!-- Pane: Work -->
+        <div class="me-panel__list me-pane" role="tabpanel" id="pane-work" aria-labelledby="tab-work" data-pane="work">
+          <div class="me-panel__item">
+            <strong>PT MATEREE Nusantara Utama</strong>
+            <span>Creative Team, Juni 2024 - Sekarang.</span>
+          </div>
+          <div class="me-panel__item">
+            <strong>Toko Cat Warnaku</strong>
+            <span>Visual asset &amp; marketing, Januari 2026 - Sekarang.</span>
+          </div>
+          <div class="me-panel__item">
+            <strong>PT MIBO Digital Indonesia</strong>
+            <span>Talent, Editor &amp; Host Live, Okt 2022 - Nov 2023.</span>
+          </div>
+        </div>
+
+               <div class="me-panel__links">
+          <a href="https://www.linkedin.com/in/faisalrhmnn/" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/KOTAK LINKEDIN.png" alt="" aria-hidden="true" />
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://www.instagram.com/icalrhmn/" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/KOTAK IG.png" alt="" aria-hidden="true" />
+            <span>Instagram</span>
+          </a>
+          <a href="mailto:faisaloffice8@gmail.com">
+            <img src="./assets/KOTAK GMAIL.png" alt="" aria-hidden="true" />
+            <span>Gmail</span>
+          </a>
+        </div>
+      </aside>
+
+      <!-- Torn paper edge matching Figma node 84:99 -->
+      <div class="hero__torn-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1920 82" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="hero-torn-shadow" x="-2%" y="-25%" width="104%" height="150%">
+              <feDropShadow dx="-1" dy="-5" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.26" />
+            </filter>
+          </defs>
+          <path
+            d="M0 32 L110 54 L220 42 L330 30 L440 24 L550 24 L660 12 L770 46 L880 8 L990 46 L1102 8 L1212 20 L1322 20 L1432 36 L1542 48 L1652 42 L1762 14 L1840 14 L1920 40 V82 H0 Z"
+            fill="#F4F4F4"
+            filter="url(#hero-torn-shadow)"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 2: DARI PASSION JADI KARIR
+         ===================================================================== -->
+    <section id="karir" class="career" aria-labelledby="career-heading">
+      <!-- Decorative floating accents -->
+      <svg
+        class="career__deco career__deco--unite"
+        viewBox="0 0 24 24"
+        fill="none"
+        aria-hidden="true"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M15 9H9V15H3V3H15V9ZM9 15H15V21H21V9H15V15H9Z"
+          fill="#EB002B"
+          transform="rotate(-12 12 12)"
+        />
+      </svg>
+
+      <img
+        src="./assets/deco-bubble-blue.svg"
+        alt=""
+        class="career__deco career__deco--bubble"
+        aria-hidden="true"
+      />
+      <img
+        src="./assets/deco-star-red.svg"
+        alt=""
+        class="career__deco career__deco--star-red"
+        aria-hidden="true"
+      />
+      <img
+        src="./assets/deco-star-purple.svg"
+        alt=""
+        class="career__deco career__deco--star-purple"
+        aria-hidden="true"
+      />
+      <svg
+        class="career__deco career__deco--northstar-yellow"
+        viewBox="0 0 62 62"
+        fill="none"
+        aria-hidden="true"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M31 6V56M6 31H56M14 14L48 48M48 14L14 48"
+          stroke="#FFE54A"
+          stroke-width="6"
+          stroke-linecap="round"
+        />
+      </svg>
+      <img
+        src="./assets/deco-northstar-teal.svg"
+        alt=""
+        class="career__deco career__deco--northstar-teal"
+        aria-hidden="true"
+      />
+
+      <div class="section-header">
+        <p class="section-eyebrow">
+          Menjadi <em>Creative Team</em> di Lintas Industri
+        </p>
+        <h2 id="career-heading" class="section-title">
+          dari passion jadi karir
+        </h2>
+      </div>
+
+      <div class="timeline-grid">
+        <!-- Periode 1 -->
+        <article id="periode-1" class="timeline-card">
+          <div class="timeline-card__header">
+            <div class="timeline-card__badge timeline-card__badge--yellow" aria-hidden="true">1</div>
+            <div class="timeline-card__meta">
+              <p class="timeline-card__date">Juni 2024 - Sekarang</p>
+              <h3 class="timeline-card__company">PT MATEREE Nusantara Utama</h3>
+            </div>
+          </div>
+          <div class="timeline-card__media">
+            <img
+              src="./assets/timeline-1-materee.png"
+              alt="Tim kreatif PT MATEREE Nusantara Utama"
+              class="timeline-card__img timeline-card__img--materee"
+            />
+          </div>
+          <p class="timeline-card__desc">
+            Menjadi <em>one man show</em> untuk <em>handle</em> konten media sosial. Membuat
+            <em>packaging design</em> untuk setiap produk baru serta melakukan proses kebutuhan
+            <em>marketing</em> setiap cabang.
+          </p>
+        </article>
+
+        <!-- Periode 2 -->
+        <article id="periode-2" class="timeline-card">
+          <div class="timeline-card__header">
+            <div class="timeline-card__badge timeline-card__badge--purple" aria-hidden="true">2</div>
+            <div class="timeline-card__meta">
+              <p class="timeline-card__date">Januari 2026 - Sekarang</p>
+              <h3 class="timeline-card__company">Toko Cat Warnaku</h3>
+            </div>
+          </div>
+          <div class="timeline-card__media">
+            <img
+              src="./assets/timeline-2-warnaku.png"
+              alt="Gerai Toko Cat Warnaku"
+              class="timeline-card__img"
+            />
+          </div>
+          <p class="timeline-card__desc">
+            Menjalankan <em>request</em> aset visual untuk toko cat yang merupakan
+            <em>sister company</em> dari Materee. Mulai dari 3d layout, koordinasi PANAKO, hingga
+            <em>design</em> medsos dan pemasaran.
+          </p>
+        </article>
+
+        <!-- Periode 3 -->
+        <article id="periode-3" class="timeline-card">
+          <div class="timeline-card__header">
+            <div class="timeline-card__badge timeline-card__badge--red" aria-hidden="true">3</div>
+            <div class="timeline-card__meta">
+              <p class="timeline-card__date">Oktober 2022-November 2023</p>
+              <h3 class="timeline-card__company">PT MIBO Digital Indonesia</h3>
+            </div>
+          </div>
+          <div class="timeline-card__media">
+            <img
+              src="./assets/timeline-3-mibo.png"
+              alt="Produksi konten dan live di PT MIBO Digital Indonesia"
+              class="timeline-card__img"
+            />
+          </div>
+          <p class="timeline-card__desc">
+            Dipercayai diawal untuk <em>handle</em> konten <em>short form</em>, menjadi
+            <em>Talent</em> sekaligus <em>Editor</em> untuk konten <em>long form</em>, menjadi
+            <em>Script Writer</em> dan <em>Content Planner</em> hingga menjadi
+            <em>Host Live</em>.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 3: EKSPLORASI KARYA — ARSENAL KREATIF LINTAS MEDIUM
+         ===================================================================== -->
+    <section id="eksplorasi" class="arsenal" aria-labelledby="arsenal-heading">
+      <!-- Torn top transition from Career (#F4F4F4) into Arsenal (#FFF7F0) -->
+      <div class="section-torn-top" aria-hidden="true">
+        <svg viewBox="0 0 1920 93" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="arsenal-torn-shadow" x="-2%" y="-25%" width="104%" height="150%">
+              <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#000000" flood-opacity="0.16" />
+            </filter>
+          </defs>
+          <path
+            d="M0 0 H1920 V45 L1810 62 L1700 32 L1590 56 L1480 68 L1370 48 L1260 28 L1150 48 L1040 18 L930 58 L820 22 L710 62 L600 36 L490 48 L380 28 L270 52 L160 66 L0 36 Z"
+            fill="#F4F4F4"
+            filter="url(#arsenal-torn-shadow)"
+          />
+        </svg>
+      </div>
+
+      <!-- Decorative Unite Shapes -->
+      <svg class="arsenal__deco arsenal__deco--left" viewBox="0 0 360 360" fill="none" aria-hidden="true">
+        <path d="M210 150H150V210H70V70H210V150ZM150 210H210V290H290V150H210V210H150Z" fill="#FFE54A" />
+      </svg>
+      <svg class="arsenal__deco arsenal__deco--right" viewBox="0 0 360 360" fill="none" aria-hidden="true">
+        <path d="M210 150H150V210H70V70H210V150ZM150 210H210V290H290V150H210V210H150Z" fill="#0F96A9" />
+      </svg>
+
+      <div class="section-header">
+        <p class="section-eyebrow">Eksplorasi Karya</p>
+        <h2 id="arsenal-heading" class="section-title section-title--medium">
+          Arsenal kreatif lintas medium
+        </h2>
+        <p class="section-subtitle">
+          Mulai dari hal teknis hingga kemampuan untuk kebutuhan penjualan
+        </p>
+      </div>
+
+      <!-- 5 Overlapping Medium Tiles (exact Figma SVG assets from 340:11) -->
+      <div class="arsenal-cards" role="list" aria-label="Kategori medium kreatif">
+        <a
+          href="./graphic-design.html"
+          class="arsenal-tile"
+          data-medium="gd"
+          role="listitem"
+          aria-label="Buka Graphic Design Portfolio"
+        >
+          <span class="arsenal-tile__layer">
+            <img src="./assets/arsenal-red-bg.svg" alt="" class="arsenal-tile__bg" />
+            <img src="./assets/arsenal-red-inner.svg" alt="" class="arsenal-tile__inner" />
+            <img src="./assets/arsenal-gloss.svg" alt="" class="arsenal-tile__gloss" />
+          </span>
+          <span class="arsenal-tile__content">
+            <span class="arsenal-tile__code">GD</span>
+            <span class="arsenal-tile__name">Graphic Design</span>
+          </span>
+        </a>
+
+        <a
+          href="./posm.html"
+          class="arsenal-tile"
+          data-medium="posm"
+          role="listitem"
+          aria-label="Buka Point of Sales Marketing"
+        >
+          <span class="arsenal-tile__layer">
+            <img src="./assets/arsenal-teal-bg.svg" alt="" class="arsenal-tile__bg" />
+            <img src="./assets/arsenal-teal-inner.svg" alt="" class="arsenal-tile__inner" />
+            <img src="./assets/arsenal-gloss.svg" alt="" class="arsenal-tile__gloss" />
+          </span>
+          <span class="arsenal-tile__content">
+            <span class="arsenal-tile__code arsenal-tile__code--posm">POSM</span>
+            <span class="arsenal-tile__name">Point of Sales Marketing</span>
+          </span>
+        </a>
+
+        <a
+          href="./packaging.html"
+          class="arsenal-tile"
+          data-medium="pkg"
+          role="listitem"
+          aria-label="Buka Packaging & Product Labeling"
+        >
+          <span class="arsenal-tile__layer">
+            <img src="./assets/arsenal-purple-bg.svg" alt="" class="arsenal-tile__bg" />
+            <img src="./assets/arsenal-purple-inner.svg" alt="" class="arsenal-tile__inner" />
+            <img src="./assets/arsenal-gloss.svg" alt="" class="arsenal-tile__gloss" />
+          </span>
+          <span class="arsenal-tile__content">
+            <span class="arsenal-tile__code">PKG</span>
+            <span class="arsenal-tile__name">Packaging &amp; Product Labeling</span>
+          </span>
+        </a>
+
+        <a
+          href="./talent.html"
+          class="arsenal-tile"
+          data-medium="tlnt"
+          role="listitem"
+          aria-label="Buka Talent for Brand Video"
+        >
+          <span class="arsenal-tile__layer">
+            <img src="./assets/arsenal-yellow-bg.svg" alt="" class="arsenal-tile__bg" />
+            <img src="./assets/arsenal-yellow-inner.svg" alt="" class="arsenal-tile__inner" />
+            <img src="./assets/arsenal-gloss.svg" alt="" class="arsenal-tile__gloss" />
+          </span>
+          <span class="arsenal-tile__content">
+            <span class="arsenal-tile__code">TLNT</span>
+            <span class="arsenal-tile__name">Talent for Brand Video</span>
+          </span>
+        </a>
+
+        <a
+          href="./host-live.html"
+          class="arsenal-tile"
+          data-medium="live"
+          role="listitem"
+          aria-label="Buka Host E-Commerce Live"
+        >
+          <span class="arsenal-tile__layer">
+            <img src="./assets/arsenal-red-bg.svg" alt="" class="arsenal-tile__bg" />
+            <img src="./assets/arsenal-red-inner.svg" alt="" class="arsenal-tile__inner" />
+            <img src="./assets/arsenal-gloss.svg" alt="" class="arsenal-tile__gloss" />
+          </span>
+          <span class="arsenal-tile__content">
+            <span class="arsenal-tile__code">LIVE</span>
+            <span class="arsenal-tile__name">Host E-Commerce Live</span>
+          </span>
+        </a>
+      </div>
+
+      <!-- Legend Matrix -->
+      <div class="arsenal-legend">
+        <a href="./graphic-design.html" class="legend-item legend-item--link" data-medium="gd">
+          <span class="legend-item__code legend-item__code--gd">GD</span>
+          <div class="legend-item__body">
+            <h3 class="legend-item__title">Graphic Design</h3>
+            <p class="legend-item__tags">Materee &bull; Toko Cat Warnaku &bull; Personal Project</p>
+          </div>
+        </a>
+
+        <a href="./posm.html" class="legend-item legend-item--link" data-medium="posm">
+          <span class="legend-item__code legend-item__code--posm">POSM</span>
+          <div class="legend-item__body">
+            <h3 class="legend-item__title">Point of Sales Marketing</h3>
+            <p class="legend-item__tags">Toko Cat Warnaku &bull; Materee</p>
+          </div>
+        </a>
+
+        <a href="./packaging.html" class="legend-item legend-item--link" data-medium="pkg">
+          <span class="legend-item__code legend-item__code--pkg">PKG</span>
+          <div class="legend-item__body">
+            <h3 class="legend-item__title">Packaging &amp; Product Labeling</h3>
+            <p class="legend-item__tags">Materee</p>
+          </div>
+        </a>
+
+        <a href="./talent.html" class="legend-item legend-item--link" data-medium="tlnt">
+          <span class="legend-item__code legend-item__code--tlnt">TLNT</span>
+          <div class="legend-item__body">
+            <h3 class="legend-item__title">Talent for Brand Video</h3>
+            <p class="legend-item__tags">MIBO</p>
+          </div>
+        </a>
+
+        <a href="./host-live.html" class="legend-item legend-item--link" data-medium="live">
+          <span class="legend-item__code legend-item__code--live">LIVE</span>
+          <div class="legend-item__body">
+            <h3 class="legend-item__title">Host E-Commerce Live</h3>
+            <p class="legend-item__tags">MIBO</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 4: MY TOOLKIT — ALAT TEMPUR MULTI-DIMENSI
+         ===================================================================== -->
+    <section id="toolkit" class="toolkit" aria-labelledby="toolkit-heading">
+      <div class="toolkit__torn-top" aria-hidden="true">
+        <div class="toolkit__torn-top-inner">
+          <img src="./assets/toolkit-torn-top.svg" alt="" />
+        </div>
+      </div>
+
+      <img src="./assets/toolkit-glow.svg" alt="" class="toolkit__glow" aria-hidden="true" />
+      <img
+        src="./assets/toolkit-northstar-teal.svg"
+        alt=""
+        class="toolkit__deco-northstar"
+        aria-hidden="true"
+      />
+      <img
+        src="./assets/deco-star-purple.svg"
+        alt=""
+        class="toolkit__deco-star-purple"
+        aria-hidden="true"
+      />
+
+      <div class="section-header">
+        <p class="section-eyebrow">My Toolkit</p>
+        <h2 id="toolkit-heading" class="section-title section-title--medium">
+          Alat tempur multi-dimensi
+        </h2>
+        <p class="section-subtitle">
+          Ini adalah ekstensi dari cara saya menerjemahkan masalah bisnis menjadi solusi desain
+        </p>
+      </div>
+
+      <div class="toolkit-grid">
+        <!-- 1. Adobe Photoshop -->
+        <div class="tool-card">
+          <div class="tool-card__icon-box">
+            <img src="./assets/tool-ps.svg" alt="Adobe Photoshop" class="tool-card__icon-bg" />
+          </div>
+          <p class="tool-card__label">Adobe Photoshop</p>
+        </div>
+
+        <!-- 2. Figma -->
+        <div class="tool-card">
+          <div class="tool-card__icon-box">
+            <img src="./assets/tool-card-dark.svg" alt="" class="tool-card__icon-bg" />
+            <div class="tool-card__figma-wrap">
+              <img src="./assets/tool-figma-icon.svg" alt="Figma" />
+            </div>
+          </div>
+          <p class="tool-card__label">Figma</p>
+        </div>
+
+        <!-- 3. Gemini -->
+        <div class="tool-card">
+          <div class="tool-card__icon-box">
+            <img src="./assets/tool-card-light.svg" alt="" class="tool-card__icon-bg" />
+            <div class="tool-card__gemini-wrap">
+              <img src="./assets/Google%20Gemini%20icon%202025.png" alt="Gemini" class="tool-card__gemini-png" />
+            </div>
+          </div>
+          <p class="tool-card__label">Gemini</p>
+        </div>
+
+        <!-- 4. Google Flow -->
+        <div class="tool-card">
+          <div class="tool-card__icon-box">
+            <img src="./assets/tool-flow.svg" alt="Google Flow" class="tool-card__icon-bg" />
+          </div>
+          <p class="tool-card__label">Google Flow</p>
+        </div>
+
+        <!-- 5. Capcut -->
+        <div class="tool-card">
+          <div class="tool-card__icon-box">
+            <img src="./assets/tool-capcut.svg" alt="Capcut" class="tool-card__icon-bg" />
+          </div>
+          <p class="tool-card__label">Capcut</p>
+        </div>
+
+        <!-- 6. Pinterest -->
+        <div class="tool-card">
+          <div class="tool-card__icon-box">
+            <img src="./assets/tool-pinterest.svg" alt="Pinterest" class="tool-card__icon-bg" />
+          </div>
+          <p class="tool-card__label">Pinterest</p>
+        </div>
+
+        <!-- 7. Sketchup -->
+        <div class="tool-card">
+          <div class="tool-card__icon-box">
+            <img src="./assets/tool-claude-icon.png" alt="Sketchup" class="tool-card__icon-bg" />
+          </div>
+          <p class="tool-card__label">Claude</p>
+        </div>
+
+        <!-- 8. Spreadsheet -->
+        <div class="tool-card">
+          <div class="tool-card__icon-box">
+            <img src="./assets/tool-card-light.svg" alt="" class="tool-card__icon-bg" />
+            <div class="tool-card__sheets-wrap" aria-label="Spreadsheet">
+              <div class="tool-card__sheets-layer"><img src="./assets/sheets-m1.svg" alt="" /></div>
+              <div class="tool-card__sheets-layer"><img src="./assets/sheets-m2.svg" alt="" /></div>
+              <div class="tool-card__sheets-layer"><img src="./assets/sheets-m3.svg" alt="" /></div>
+              <div class="tool-card__sheets-fold-wrap">
+                <img src="./assets/sheets-m4.svg" alt="" />
+              </div>
+              <div class="tool-card__sheets-layer"><img src="./assets/sheets-m5.svg" alt="" /></div>
+              <div class="tool-card__sheets-layer"><img src="./assets/sheets-m6.svg" alt="" /></div>
+              <div class="tool-card__sheets-layer"><img src="./assets/sheets-m7.svg" alt="" /></div>
+              <div class="tool-card__sheets-layer"><img src="./assets/sheets-path.svg" alt="Spreadsheet" /></div>
+            </div>
+          </div>
+          <p class="tool-card__label">Spreadsheet</p>
+        </div>
+
+        <!-- 9. ElevenLabs -->
+        <div class="tool-card">
+          <div class="tool-card__icon-box">
+            <img src="./assets/tool-elevenlabs.svg" alt="ElevenLabs" class="tool-card__icon-bg" />
+          </div>
+          <p class="tool-card__label">ElevenLabs</p>
+        </div>
+
+        <!-- 10. Google Docs -->
+        <div class="tool-card">
+          <div class="tool-card__icon-box">
+            <img src="./assets/tool-card-light.svg" alt="" class="tool-card__icon-bg" />
+            <div class="tool-card__docs-wrap">
+              <img src="./assets/tool-docs-icon.svg" alt="Google Docs" />
+            </div>
+          </div>
+          <p class="tool-card__label">Google Docs</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 5: TITIK TEMU — KONEKSI & JEJARING
+         ===================================================================== -->
+    <section id="kontak" class="connect" aria-labelledby="connect-heading">
+      <!-- Torn top transition from Toolkit (#FCF5D4) into Sky -->
+      <div class="section-torn-top" aria-hidden="true">
+        <svg viewBox="0 0 1920 55" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M0 0 H1920 V26 L1800 38 L1680 18 L1560 36 L1440 42 L1320 20 L1200 36 L1080 14 L960 40 L840 16 L720 34 L600 18 L480 38 L360 22 L240 40 L120 20 L0 32 Z"
+            fill="#FCF5D4"
+          />
+        </svg>
+      </div>
+
+      <!-- Clouds -->
+      <div class="connect__clouds" aria-hidden="true">
+        <img src="./assets/AWAN.png" alt="" class="connect__clouds-img" />
+      </div>
+
+      <div class="section-header">
+        <p class="section-eyebrow">Titik Temu</p>
+        <h2 id="connect-heading" class="section-title section-title--medium">
+          koneksi &amp; jejaring
+        </h2>
+        <p class="section-subtitle">
+          Terhubung secara profesional untuk peluang baru, atau intip eksperimen kreatif saya di
+          media sosial
+        </p>
+      </div>
+
+      <div class="connect__sign-stage">
+        <div class="highway-sign">
+          <div class="highway-sign__frame">
+            <div class="highway-sign__grid">
+              <!-- 1. Gmail -->
+              <div class="sign-node sign-node--email">
+                <a
+                  href="mailto:faisaloffice8@gmail.com"
+                  class="sign-badge"
+                  aria-label="Kirim email ke faisaloffice8@gmail.com"
+                >
+                  <img src="./assets/Rounded%20Gmail.png" alt="Gmail" />
+                </a>
+                <div class="email-row">
+                  <a href="mailto:faisaloffice8@gmail.com" class="email-link">
+                    faisaloffice8@gmail.com
+                  </a>
+                  <button
+                    type="button"
+                    id="copy-email-btn"
+                    class="copy-btn"
+                    aria-label="Salin alamat email faisaloffice8@gmail.com"
+                    title="Salin email"
+                  >
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" />
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- 2. LinkedIn -->
+              <div class="sign-node">
+                <div class="sign-node__caption sign-node__caption--top">
+                  <svg class="sign-node__arrow" viewBox="0 0 22 46" fill="none" aria-hidden="true">
+                    <path d="M18 4 C6 12 4 28 11 40" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+                    <path d="M5 35 L11 41 L16 34" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>Perjalanan karir dan<br />tempat belajar</span>
+                </div>
+                <a
+                  href="https://www.linkedin.com/in/faisalrhmnn/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="sign-badge"
+                  aria-label="LinkedIn Faisal Rahman"
+                >
+                  <img src="./assets/Rounded%20Linkedin.png" alt="LinkedIn" />
+                </a>
+              </div>
+
+              <!-- 3. Behance -->
+              <div class="sign-node">
+                <a
+                  href="https://www.behance.net/icalrhmn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="sign-badge"
+                  aria-label="Behance Faisal Rahman"
+                >
+                  <img src="./assets/Rounded%20Behance.png" alt="Behance" />
+                </a>
+                <div class="sign-node__caption sign-node__caption--bottom">
+                  <svg class="sign-node__arrow" viewBox="0 0 22 46" fill="none" aria-hidden="true">
+                    <path d="M18 42 C6 34 4 18 11 6" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+                    <path d="M5 11 L11 5 L16 12" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>Lihat eksplorasi desain grafis<br />dan arsip karya visual lainnya</span>
+                </div>
+              </div>
+
+              <!-- 4. Instagram -->
+              <div class="sign-node">
+                <div class="sign-node__caption sign-node__caption--top">
+                  <svg class="sign-node__arrow" viewBox="0 0 22 46" fill="none" aria-hidden="true">
+                    <path d="M18 4 C6 12 4 28 11 40" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+                    <path d="M5 35 L11 41 L16 34" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>Tempat mengekspresikan<br />diri melalui visual</span>
+                </div>
+                <a
+                  href="https://www.instagram.com/icalrhmn/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="sign-badge"
+                  aria-label="Instagram Faisal Rahman"
+                >
+                  <img src="./assets/Rounded%20IG.png" alt="Instagram" />
+                </a>
+              </div>
+
+              <!-- 5. Curriculum Vitae -->
+              <div class="sign-node">
+                <a
+                  href="./assets/CV-Faisal-Rahman.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="sign-badge"
+                  aria-label="Buka Curriculum Vitae Faisal Rahman (PDF)"
+                >
+                  <img src="./assets/Rounded%20CV.png" alt="Curriculum Vitae" />
+                </a>
+                <div class="sign-node__caption sign-node__caption--bottom">
+                  <svg class="sign-node__arrow" viewBox="0 0 22 46" fill="none" aria-hidden="true">
+                    <path d="M18 42 C6 34 4 18 11 6" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+                    <path d="M5 11 L11 5 L16 12" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>Faisal Rahman<br />Curriculum Vitae</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Highway Poles + Hills & Road Scenic Footer -->
+      <div class="connect__scenery" aria-hidden="true">
+        <div class="sign-poles">
+          <div class="sign-pole"><img src="./assets/TIANG1.png" alt="" /></div>
+          <div class="sign-pole"><img src="./assets/TIANG2.png" alt="" /></div>
+          <div class="sign-pole"><img src="./assets/TIANG3.png" alt="" /></div>
+        </div>
+
+        <img src="./assets/BUKIT.png" alt="" class="scenery-layer scenery-layer--bukit" />
+        <img src="./assets/JALAN.png" alt="" class="scenery-layer scenery-layer--jalan" />
+        <img src="./assets/RUMPUT.png" alt="" class="scenery-layer scenery-layer--rumput" />
+      </div>
+    </section>
+  </main>
+
+  <div id="copy-toast" class="copy-toast" role="status" aria-live="polite"></div>
+
+    <script>
+    (function () {
+      var hero  = document.querySelector('.hero');
+      var btn   = document.getElementById('meBtn');
+      var panel = document.getElementById('mePanel');
+      var close = document.getElementById('meClose');
+      if (!hero || !btn || !panel) return;
+
+      function openMe() {
+        hero.classList.add('is-me');
+        btn.setAttribute('aria-expanded', 'true');
+        panel.setAttribute('aria-hidden', 'false');
+      }
+      function closeMe() {
+        hero.classList.remove('is-me');
+        btn.setAttribute('aria-expanded', 'false');
+        panel.setAttribute('aria-hidden', 'true');
+      }
+
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        openMe();
+      }, true);
+
+      close.addEventListener('click', closeMe);
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeMe();
+      });
+
+      hero.addEventListener('click', function (e) {
+        if (hero.classList.contains('is-me') && !panel.contains(e.target)) closeMe();
+      });
+
+      // ===== Tab Education / Work =====
+      var tabs  = panel.querySelectorAll('.me-tab');
+      var panes = panel.querySelectorAll('.me-pane');
+
+      function showTab(name) {
+        tabs.forEach(function (t) {
+          var on = t.dataset.tab === name;
+          t.classList.toggle('is-active', on);
+          t.setAttribute('aria-selected', on ? 'true' : 'false');
+        });
+        panes.forEach(function (p) {
+          p.classList.toggle('is-active', p.dataset.pane === name);
+        });
+      }
+
+      tabs.forEach(function (t) {
+        t.addEventListener('click', function () { showTab(t.dataset.tab); });
+      });
+    })();
+  </script>
+</body>
+</html>
